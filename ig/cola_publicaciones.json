@@ -127,6 +127,18 @@
    "fecha": "2026-11-28",
    "tipo": "historia",
    "id": "17915148789592990"
+  },
+  {
+   "fecha": "2026-11-29",
+   "tipo": "post",
+   "id": "18029576591866344",
+   "permalink": "https://www.instagram.com/p/DgV8qv0DOuY/",
+   "tema": "Qué puede hacer Rick por ti"
+  },
+  {
+   "fecha": "2026-11-29",
+   "tipo": "historia",
+   "id": "18406366123201332"
   }
  ],
  "cronograma": [
@@ -195,12 +207,96 @@
    "fecha": "2026-11-29",
    "tag": "LEGAL.IA",
    "tema": "Qué puede hacer Rick por ti: preguntas, artículos y escritos",
-   "estado": "pendiente"
+   "estado": "publicada"
   },
   {
    "fecha": "2026-11-30",
    "tag": "GACETA OFICIAL",
    "tema": "Resumen de Gacetas de la semana 23-29 nov",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tag": "LABORAL",
+   "tema": "Vacaciones anuales: días y bono vacacional (LOTTT, verificar arts. 190 y 192)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tag": "CIVIL",
+   "tema": "Prescripción: cuánto tiempo tienes para reclamar (Código Civil, verificar art. 1977)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "tag": "LABORAL",
+   "tema": "Utilidades: mínimo y máximo de días (LOTTT, verificar art. 131)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "tag": "PENAL",
+   "tema": "Derechos del imputado (COPP, verificar art. 127)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-05",
+   "tag": "FAMILIA",
+   "tema": "Causales de divorcio (Código Civil, verificar art. 185)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "tag": "LEGAL.IA",
+   "tema": "Cómo usar Rick para revisar un contrato",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tag": "GACETA OFICIAL",
+   "tema": "Resumen de Gacetas de la semana 30 nov - 6 dic",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "tag": "LABORAL",
+   "tema": "Prestaciones sociales: cómo se calculan (LOTTT, verificar art. 142)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-09",
+   "tag": "TRIBUTARIO",
+   "tema": "IGTF: qué es y cuándo se paga (verificar texto vigente)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "tag": "LABORAL",
+   "tema": "Jornada nocturna y su bono (LOTTT, verificar arts. 173 y 117)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-11",
+   "tag": "ESTUDIANTES",
+   "tema": "Progresividad de los derechos humanos (CRBV, verificar art. 19)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "tag": "CIVIL",
+   "tema": "Compraventa: qué es y cuándo se perfecciona (Código Civil, verificar arts. 1474 y 1161)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-13",
+   "tag": "LEGAL.IA",
+   "tema": "Preguntas frecuentes sobre Rick y los planes",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tag": "GACETA OFICIAL",
+   "tema": "Resumen de Gacetas de la semana 7-13 dic",
    "estado": "pendiente"
   }
  ]
