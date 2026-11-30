@@ -139,6 +139,18 @@
    "fecha": "2026-11-29",
    "tipo": "historia",
    "id": "18406366123201332"
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "post",
+   "id": "18139958899710124",
+   "permalink": "https://www.instagram.com/p/DgYhfRdjxjp/",
+   "tema": "Resumen legal semana 23-29 nov (Ext. 7.094, Endeudamiento, Ley Simón Bolívar)"
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "historia",
+   "id": "18111387638343225"
   }
  ],
  "cronograma": [
@@ -213,7 +225,7 @@
    "fecha": "2026-11-30",
    "tag": "GACETA OFICIAL",
    "tema": "Resumen de Gacetas de la semana 23-29 nov",
-   "estado": "pendiente"
+   "estado": "publicada"
   },
   {
    "fecha": "2026-12-01",
