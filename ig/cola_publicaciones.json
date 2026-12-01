@@ -151,6 +151,18 @@
    "fecha": "2026-11-30",
    "tipo": "historia",
    "id": "18111387638343225"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "post",
+   "id": "18136347746510861",
+   "permalink": "https://www.instagram.com/p/DgbGUs3DvYB/",
+   "tema": "Vacaciones LOTTT (arts. 190 y 192)"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "historia",
+   "id": "18111408833252158"
   }
  ],
  "cronograma": [
@@ -231,7 +243,7 @@
    "fecha": "2026-12-01",
    "tag": "LABORAL",
    "tema": "Vacaciones anuales: días y bono vacacional (LOTTT, verificar arts. 190 y 192)",
-   "estado": "pendiente"
+   "estado": "publicada"
   },
   {
    "fecha": "2026-12-02",
