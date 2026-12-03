@@ -175,6 +175,18 @@
       "fecha": "2026-12-02",
       "tipo": "historia",
       "id": "18116464765891507"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tipo": "post",
+      "id": "17882184018568156",
+      "permalink": "https://www.instagram.com/p/DggPxA2G-nB/",
+      "tema": "Utilidades (LOTTT arts. 131-132)"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tipo": "historia",
+      "id": "17982777215917727"
     }
   ],
   "cronograma": [
@@ -267,7 +279,7 @@
       "fecha": "2026-12-03",
       "tag": "LABORAL",
       "tema": "Utilidades: mínimo y máximo de días (LOTTT, verificar art. 131)",
-      "estado": "pendiente"
+      "estado": "publicada"
     },
     {
       "fecha": "2026-12-04",
