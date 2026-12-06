@@ -211,6 +211,18 @@
    "fecha": "2026-12-05",
    "tipo": "historia",
    "id": "17872894950661818"
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "post",
+   "id": "18004929026814021",
+   "permalink": "https://www.instagram.com/p/Dgn-OA3DuCK/",
+   "tema": "Rick revisa tu contrato (adjuntar, analizar, redactar)"
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "historia",
+   "id": "18124384016071328"
   }
  ],
  "cronograma": [
@@ -321,7 +333,7 @@
    "fecha": "2026-12-06",
    "tag": "LEGAL.IA",
    "tema": "Cómo usar Rick para revisar un contrato",
-   "estado": "pendiente"
+   "estado": "publicada"
   },
   {
    "fecha": "2026-12-07",
