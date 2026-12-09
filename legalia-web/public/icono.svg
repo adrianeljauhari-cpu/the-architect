@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#fff"/><g transform="translate(256 262) scale(0.56) translate(-360 -424)">
+<g transform="translate(206 402) rotate(-21)" fill="#C9A24A">
+ <path d="M-12 -20 L12 -20 L12 -270 L0 -296 L-12 -270 Z"/><rect x="-30" y="-26" width="60" height="14" rx="6"/>
+ <rect x="-5" y="-14" width="10" height="44" rx="4"/><circle cx="0" cy="36" r="8"/></g>
+<g fill="#14213D">
+ <ellipse cx="318" cy="104" rx="40" ry="46"/><circle cx="304" cy="66" r="25"/>
+ <ellipse cx="333" cy="113" rx="35" ry="44" transform="rotate(-8 333 113)"/>
+ <path d="M318 145 L316 178 C295 182 272 188 262 200 C252 215 255 240 262 262 C272 300 290 320 296 340
+  C285 380 270 420 268 460 C268 520 285 570 292 620 C292 680 270 740 248 780 L452 780
+  C440 760 420 720 405 690 C395 650 392 620 398 580 C410 530 418 480 405 445 C392 400 372 370 372 340
+  C378 310 395 285 398 258 C402 235 400 210 392 198 C380 186 358 180 346 178 L348 145 Z"/>
+ </g>
+<g fill="none" stroke="#14213D" stroke-linecap="round" stroke-linejoin="round" stroke-width="28">
+ <path d="M384 206 Q430 228 460 216 L490 182"/><path d="M270 212 Q244 290 230 332 Q216 372 208 398"/></g>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7">
+ <path d="M272 206 C318 262 366 330 402 436"/>
+ <path d="M300 470 C312 560 302 680 280 772"/><path d="M345 360 C362 480 342 610 360 772"/><path d="M384 610 C388 680 398 730 414 772"/>
+ <path d="M296 340 C320 350 350 350 372 340"/></g>
+<path d="M290 98 C310 96 345 100 370 108 L367 128 C342 120 310 116 291 118 Z" fill="#C9A24A"/>
+<path d="M292 104 L262 130 L272 136 Z M292 112 L272 150 L282 152 Z" fill="#C9A24A"/>
+<g fill="none" stroke="#C9A24A" stroke-linecap="round" stroke-linejoin="round">
+ <line x1="494" y1="104" x2="494" y2="186" stroke-width="8"/>
+ <path d="M405 196 Q494 174 583 196" stroke-width="14"/>
+ <path d="M412 192 L385 285 M412 192 L440 285 M576 192 L549 285 M576 192 L604 285" stroke-width="3.5"/>
+ <path d="M375 285 Q412 318 450 285 Z M539 285 Q576 318 614 285 Z" fill="#C9A24A" stroke-width="6"/></g>
+<circle cx="494" cy="98" r="10" fill="#C9A24A"/><ellipse cx="494" cy="138" rx="15" ry="20" fill="#C9A24A"/>
+<circle cx="494" cy="178" r="16" fill="#14213D"/><circle cx="206" cy="402" r="17" fill="#14213D"/></g></svg>
