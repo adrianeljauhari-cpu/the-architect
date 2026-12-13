@@ -286,6 +286,13 @@
       "post_id": "18117140570176622",
       "permalink": "https://www.instagram.com/p/Dg3bBMhDea8/",
       "historia_id": "17870386527675628"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tema": "Preguntas frecuentes sobre Rick y los planes",
+      "post_id": "18104233910652123",
+      "permalink": "https://www.instagram.com/p/Dg5_0aUjuV3/",
+      "historia_id": "18125298584084931"
     }
   ],
   "cronograma": [
@@ -438,12 +445,96 @@
       "fecha": "2026-12-13",
       "tag": "LEGAL.IA",
       "tema": "Preguntas frecuentes sobre Rick y los planes",
-      "estado": "pendiente"
+      "estado": "publicada"
     },
     {
       "fecha": "2026-12-14",
       "tag": "GACETA OFICIAL",
       "tema": "Resumen de Gacetas de la semana 7-13 dic",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-15",
+      "tag": "LABORAL",
+      "tema": "Utilidades: plazo de pago y mínimo de días (LOTTT, verificar arts. 131-132)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tag": "FAMILIA",
+      "tema": "Obligación de manutención en la LOPNNA (verificar arts. 365-366)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tag": "LABORAL",
+      "tema": "Vacaciones y bono vacacional (LOTTT, verificar arts. 190 y 192)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tag": "PENAL",
+      "tema": "Derechos del imputado (COPP, verificar art. 127)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-19",
+      "tag": "TRIBUTARIO",
+      "tema": "Prescripción de obligaciones tributarias (COT, verificar arts. 55-56)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-20",
+      "tag": "LEGAL.IA",
+      "tema": "Rick te ayuda a redactar documentos",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tag": "GACETA OFICIAL",
+      "tema": "Resumen de Gacetas de la semana 14-20 dic",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-22",
+      "tag": "LABORAL",
+      "tema": "Días feriados de diciembre y su pago (LOTTT, verificar arts. 184 y 120)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tag": "CIVIL",
+      "tema": "Arrendamiento: obligaciones de arrendador y arrendatario (CC, verificar arts. 1.585 y 1.592)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-24",
+      "tag": "ESTUDIANTES",
+      "tema": "Jerarquía de las normas en Venezuela (CRBV, verificar art. 7)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tag": "FAMILIA",
+      "tema": "Régimen de convivencia familiar (LOPNNA, verificar art. 385)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tag": "CIVIL",
+      "tema": "Testamento: formas y requisitos (CC, verificar arts. 833 y 852)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tag": "LEGAL.IA",
+      "tema": "Rick: preguntas frecuentes sobre privacidad y fuentes",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-28",
+      "tag": "GACETA OFICIAL",
+      "tema": "Resumen de Gacetas de la semana 21-27 dic",
       "estado": "pendiente"
     }
   ]
