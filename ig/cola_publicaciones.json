@@ -328,6 +328,13 @@
    "post_id": "18123709571054392",
    "permalink": "https://www.instagram.com/p/DhG3wGDjZNe/",
    "historia_id": "18088554182578180"
+  },
+  {
+   "fecha": "2026-12-19",
+   "post": "18122129921588129",
+   "permalink": "https://www.instagram.com/p/DhJcg1_jZCY/",
+   "historia": "18661037407011099",
+   "tema": "Derechos del contribuyente según la Constitución (CRBV 316, 317)"
   }
  ],
  "cronograma": [
@@ -521,7 +528,8 @@
    "fecha": "2026-12-19",
    "tag": "TRIBUTARIO",
    "tema": "Prescripción de obligaciones tributarias (COT, verificar arts. 55-56)",
-   "estado": "pendiente"
+   "estado": "publicada",
+   "nota": "Se cambió de COT 55-56 (reforma del COT en curso: la prescripción cambiaría) a CRBV 316-317"
   },
   {
    "fecha": "2026-12-20",
