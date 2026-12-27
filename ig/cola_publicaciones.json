@@ -384,6 +384,13 @@
       "permalink": "https://www.instagram.com/p/DhbeFwXJC-L/",
       "historia_id": "18108315068041140",
       "tema": "El testamento (CC 833, 836, 852, 853, verificados)"
+    },
+    {
+      "fecha": "2026-12-27",
+      "post_id": "18256848760310300",
+      "permalink": "https://www.instagram.com/p/DheC8lQjdLh/",
+      "historia_id": "17884663989651408",
+      "tema": "¿De dónde salen las respuestas de Rick? (fuentes)"
     }
   ],
   "cronograma": [
@@ -628,12 +635,97 @@
       "fecha": "2026-12-27",
       "tag": "LEGAL.IA",
       "tema": "Rick: preguntas frecuentes sobre privacidad y fuentes",
-      "estado": "pendiente"
+      "estado": "publicada",
+      "nota": "Privacidad no verificable; se publicó solo fuentes (verificado en la app y /salud)"
     },
     {
       "fecha": "2026-12-28",
       "tag": "GACETA OFICIAL",
       "tema": "Resumen de Gacetas de la semana 21-27 dic",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-29",
+      "tag": "LABORAL",
+      "tema": "Vacaciones anuales (LOTTT, verificar arts. 190-192)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-30",
+      "tag": "CIVIL",
+      "tema": "Prescripción de las acciones (CC, verificar arts. 1.952 y 1.977)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2026-12-31",
+      "tag": "LABORAL",
+      "tema": "Vence la inamovilidad del D5070: qué cambia (verificar Gaceta y prórroga)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-01",
+      "tag": "ESTUDIANTES",
+      "tema": "Derechos humanos en la CRBV (verificar arts. 19 y 22)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-02",
+      "tag": "PENAL",
+      "tema": "Debido proceso (CRBV, verificar art. 49)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-03",
+      "tag": "LEGAL.IA",
+      "tema": "Cómo buscar una ley en la biblioteca de Legal.ia",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-04",
+      "tag": "GACETA OFICIAL",
+      "tema": "Resumen de Gacetas 28 dic - 3 ene",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-05",
+      "tag": "LABORAL",
+      "tema": "Utilidades (LOTTT, verificar arts. 131-132)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-06",
+      "tag": "FAMILIA",
+      "tema": "Obligación de los padres hacia los hijos (CC art. 282, verificar)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-07",
+      "tag": "LABORAL",
+      "tema": "Jornada de trabajo (LOTTT, verificar art. 173)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-08",
+      "tag": "TRIBUTARIO",
+      "tema": "Principios tributarios en la CRBV (verificar arts. 316 y 317)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-09",
+      "tag": "CIVIL",
+      "tema": "Compraventa (CC, verificar arts. 1.474 y 1.487)",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-10",
+      "tag": "LEGAL.IA",
+      "tema": "Cómo preparar una buena consulta para Rick",
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-01-11",
+      "tag": "GACETA OFICIAL",
+      "tema": "Resumen de Gacetas 4-10 ene",
       "estado": "pendiente"
     }
   ]
